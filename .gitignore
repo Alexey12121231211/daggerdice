@@ -28,3 +28,6 @@ coverage/
 *.sw?
 
 .wrangler/state
+
+# Unhashed theme folder created by @3d-dice/dice-box npm install
+public/assets/themes/default/
